@@ -1,0 +1,38 @@
+# Dependencies
+**/node_modules/
+
+# Build output and test coverage
+**/dist/
+**/dist-ssr/
+**/build/
+**/coverage/
+**/.nyc_output/
+**/*.tsbuildinfo
+
+# Local environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs and temporary files
+**/*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+**/.temp/
+**/.tmp/
+**/pids/
+**/*.pid
+**/*.pid.lock
+**/*.seed
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.user
+*.sln
